@@ -31,3 +31,12 @@
 - `engine/src/packs/istanbul.js`: gece Osmanlı mahallesi (cumbalı evler, fener, çeşme, cami silueti, çatılar).
 - `engine/src/fire.js`: yangın efekti.
 - Great Stink'ten Viktorya setleri: `stories/buyuk-koku/story.js` (Thames, Avam Kamarası, banyo, yatak odası, tünel).
+
+## Durum (6 Aralık 2026)
+
+- **Bitti:** `tulumbaci`. "The Fire Won't Go Out Until the Sultan Arrives", 43 sn, 1080×1920, Edward sesi. Yayın metni: `stories/tulumbaci/YAYIN.md`.
+- **Sıradaki:** `kar` (Osmanlı kar ticareti). Metin `stories/kar/voice/script.txt` (164 kelime), kaynaklar `stories/kar/SCRIPT.md`. Seslendirilmedi.
+- **Taslak:** `buyuk-koku` (Great Stink). Konu çok işlenmiş olduğu için **elendi**. Viktorya setleri yeniden kullanılabilir.
+- **Konu adayları:** Kapadokya güvercinlikleri (dışkı = kira), Carlo Gatti'nin Norveç buzu (Londra), Paris'in 1880 "Büyük Koku"su (Pasteur), İstanbul su terazileri.
+- **Bulut render:** Actions → render → story=<klasör>. Video `video-<hikâye>` dalına düşer. Tam çözünürlük ~20 dk.
+- **Kanal kimliği (yapılacak):** kanal adı, logo, banner, kanal açıklaması ve ayarları henüz yok. Stil: yumurta kafalı çizgi karakterler, mor (#2a1f3d) dış çizgiler, sıcak/soğuk ışık; konu: tarihteki tuhaf ama gerçek çözümler ve işleyişleri.
