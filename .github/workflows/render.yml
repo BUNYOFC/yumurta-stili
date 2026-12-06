@@ -1,12 +1,12 @@
 # Render a story on GitHub's machines, split into parts that render at the same time, then joined with the sound mix.
 #   Start it: Actions → render → Run workflow (story = folder name under stories/), or push a file stories/<story>/RENDER.
-#   Result: the "video" artifact of the run (stories/<story>/out/<story>.mp4).
+#   Result: the "video" artifact of the run, and the branch video-<story> holding just <story>.mp4 (force-pushed each time).
 name: render
 on:
   workflow_dispatch:
     inputs:
       story: { description: 'Story folder under stories/', required: true }
-      parts: { description: 'How many parts render at the same time', default: '6' }
+      parts: { description: 'How many parts render at the same time', default: '5' }
       scale: { description: '1 = 1080x1920, 0.5 = draft', default: '1' }
   push:
     paths: ['stories/*/RENDER']
@@ -35,7 +35,7 @@ jobs:
             S="${{ inputs.story }}"; N="${{ inputs.parts }}"; SC="${{ inputs.scale }}"
           else
             F=$(git diff --name-only HEAD^ HEAD | grep -E '^stories/[^/]+/RENDER$' | head -1)
-            S=$(echo "$F" | cut -d/ -f2); N=$(grep -oP 'parts=\K[0-9]+' "$F" || echo 6); SC=$(grep -oP 'scale=\K[0-9.]+' "$F" || echo 1)
+            S=$(echo "$F" | cut -d/ -f2); N=$(grep -oP 'parts=\K[0-9]+' "$F" || echo 5); SC=$(grep -oP 'scale=\K[0-9.]+' "$F" || echo 1)
           fi
           node engine/render.mjs "$S" --cues
           python3 tools/parcala.py "stories/$S/audio/cues.json" "$N" > ranges.json
@@ -69,6 +69,8 @@ jobs:
   join:
     needs: [plan, render]
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && pip install -q numpy
@@ -86,3 +88,10 @@ jobs:
           ffprobe -v error -show_entries stream=codec_type,width,height,duration -of compact "$O/$S.mp4"
       - uses: actions/upload-artifact@v4
         with: { name: video, path: 'stories/${{ needs.plan.outputs.story }}/out/${{ needs.plan.outputs.story }}.mp4', retention-days: 30 }
+      - name: Publish the video on its own branch (video-<story>), replacing the previous one
+        run: |
+          S="${{ needs.plan.outputs.story }}"
+          mkdir pub && cp "stories/$S/out/$S.mp4" pub/ && cd pub
+          git init -q -b "video-$S" && git add "$S.mp4"
+          git -c user.name="render-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "video: $S (run ${{ github.run_id }})"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "video-$S"
