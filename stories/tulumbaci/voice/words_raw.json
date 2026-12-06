@@ -1,0 +1,790 @@
+{
+ "words": [
+  {
+   "word": "In",
+   "start": 0.1,
+   "end": 0.14
+  },
+  {
+   "word": "old",
+   "start": 0.1,
+   "end": 0.4
+  },
+  {
+   "word": "Istanbul,",
+   "start": 0.4,
+   "end": 1.0
+  },
+  {
+   "word": "people",
+   "start": 1.0,
+   "end": 1.3
+  },
+  {
+   "word": "had",
+   "start": 1.3,
+   "end": 1.5
+  },
+  {
+   "word": "a",
+   "start": 1.5,
+   "end": 1.6
+  },
+  {
+   "word": "saying:",
+   "start": 1.6,
+   "end": 2.0
+  },
+  {
+   "word": "the",
+   "start": 2.7,
+   "end": 2.8
+  },
+  {
+   "word": "fire",
+   "start": 2.8,
+   "end": 3.1
+  },
+  {
+   "word": "won't",
+   "start": 3.1,
+   "end": 3.3
+  },
+  {
+   "word": "go",
+   "start": 3.3,
+   "end": 3.5
+  },
+  {
+   "word": "out",
+   "start": 3.5,
+   "end": 3.7
+  },
+  {
+   "word": "until",
+   "start": 3.7,
+   "end": 3.9
+  },
+  {
+   "word": "the",
+   "start": 3.9,
+   "end": 4.0
+  },
+  {
+   "word": "Sultan",
+   "start": 4.0,
+   "end": 4.4
+  },
+  {
+   "word": "arrives.",
+   "start": 4.4,
+   "end": 5.1
+  },
+  {
+   "word": "You",
+   "start": 5.5,
+   "end": 5.6
+  },
+  {
+   "word": "see,",
+   "start": 5.6,
+   "end": 6.0
+  },
+  {
+   "word": "the",
+   "start": 6.1,
+   "end": 6.2
+  },
+  {
+   "word": "city",
+   "start": 6.2,
+   "end": 6.5
+  },
+  {
+   "word": "was",
+   "start": 6.5,
+   "end": 6.7
+  },
+  {
+   "word": "made",
+   "start": 6.7,
+   "end": 6.9
+  },
+  {
+   "word": "of",
+   "start": 6.9,
+   "end": 7.0
+  },
+  {
+   "word": "wood,",
+   "start": 7.0,
+   "end": 7.5
+  },
+  {
+   "word": "and",
+   "start": 7.6,
+   "end": 7.8
+  },
+  {
+   "word": "its",
+   "start": 7.8,
+   "end": 7.9
+  },
+  {
+   "word": "neighborhood",
+   "start": 7.9,
+   "end": 8.4
+  },
+  {
+   "word": "firefighters",
+   "start": 8.4,
+   "end": 9.2
+  },
+  {
+   "word": "earned",
+   "start": 9.2,
+   "end": 9.4
+  },
+  {
+   "word": "no",
+   "start": 9.4,
+   "end": 9.6
+  },
+  {
+   "word": "salary.",
+   "start": 9.6,
+   "end": 10.2
+  },
+  {
+   "word": "They",
+   "start": 10.5,
+   "end": 10.7
+  },
+  {
+   "word": "lived",
+   "start": 10.7,
+   "end": 11.0
+  },
+  {
+   "word": "on",
+   "start": 11.0,
+   "end": 11.1
+  },
+  {
+   "word": "tips.",
+   "start": 11.1,
+   "end": 11.7
+  },
+  {
+   "word": "So",
+   "start": 12.1,
+   "end": 12.3
+  },
+  {
+   "word": "when",
+   "start": 12.3,
+   "end": 12.4
+  },
+  {
+   "word": "a",
+   "start": 12.4,
+   "end": 12.5
+  },
+  {
+   "word": "house",
+   "start": 12.5,
+   "end": 12.8
+  },
+  {
+   "word": "caught",
+   "start": 12.8,
+   "end": 13.0
+  },
+  {
+   "word": "fire,",
+   "start": 13.0,
+   "end": 13.5
+  },
+  {
+   "word": "rival",
+   "start": 13.7,
+   "end": 14.0
+  },
+  {
+   "word": "crews",
+   "start": 14.0,
+   "end": 14.4
+  },
+  {
+   "word": "raced",
+   "start": 14.4,
+   "end": 14.8
+  },
+  {
+   "word": "each",
+   "start": 14.8,
+   "end": 15.0
+  },
+  {
+   "word": "other",
+   "start": 15.0,
+   "end": 15.2
+  },
+  {
+   "word": "through",
+   "start": 15.2,
+   "end": 15.4
+  },
+  {
+   "word": "the",
+   "start": 15.4,
+   "end": 15.5
+  },
+  {
+   "word": "streets,",
+   "start": 15.5,
+   "end": 16.1
+  },
+  {
+   "word": "carrying",
+   "start": 16.3,
+   "end": 16.7
+  },
+  {
+   "word": "their",
+   "start": 16.7,
+   "end": 16.9
+  },
+  {
+   "word": "pump",
+   "start": 16.9,
+   "end": 17.2
+  },
+  {
+   "word": "on",
+   "start": 17.2,
+   "end": 17.3
+  },
+  {
+   "word": "their",
+   "start": 17.3,
+   "end": 17.5
+  },
+  {
+   "word": "shoulders.",
+   "start": 17.5,
+   "end": 18.1
+  },
+  {
+   "word": "The",
+   "start": 18.4,
+   "end": 18.5
+  },
+  {
+   "word": "first",
+   "start": 18.5,
+   "end": 18.8
+  },
+  {
+   "word": "to",
+   "start": 18.8,
+   "end": 19.0
+  },
+  {
+   "word": "arrive",
+   "start": 19.0,
+   "end": 19.4
+  },
+  {
+   "word": "got",
+   "start": 19.4,
+   "end": 19.6
+  },
+  {
+   "word": "the",
+   "start": 19.6,
+   "end": 19.7
+  },
+  {
+   "word": "job.",
+   "start": 19.7,
+   "end": 20.2
+  },
+  {
+   "word": "But",
+   "start": 20.6,
+   "end": 20.7
+  },
+  {
+   "word": "before",
+   "start": 20.7,
+   "end": 21.0
+  },
+  {
+   "word": "a",
+   "start": 21.0,
+   "end": 21.1
+  },
+  {
+   "word": "single",
+   "start": 21.1,
+   "end": 21.5
+  },
+  {
+   "word": "drop",
+   "start": 21.5,
+   "end": 21.8
+  },
+  {
+   "word": "of",
+   "start": 21.8,
+   "end": 22.0
+  },
+  {
+   "word": "water,",
+   "start": 22.0,
+   "end": 22.4
+  },
+  {
+   "word": "they",
+   "start": 22.6,
+   "end": 22.8
+  },
+  {
+   "word": "bargained",
+   "start": 22.8,
+   "end": 23.2
+  },
+  {
+   "word": "with",
+   "start": 23.2,
+   "end": 23.4
+  },
+  {
+   "word": "the",
+   "start": 23.4,
+   "end": 23.5
+  },
+  {
+   "word": "owner.",
+   "start": 23.5,
+   "end": 23.9
+  },
+  {
+   "word": "\"So,",
+   "start": 24.2,
+   "end": 24.4
+  },
+  {
+   "word": "how",
+   "start": 24.4,
+   "end": 24.6
+  },
+  {
+   "word": "much",
+   "start": 24.6,
+   "end": 24.8
+  },
+  {
+   "word": "is",
+   "start": 24.8,
+   "end": 25.0
+  },
+  {
+   "word": "your",
+   "start": 25.0,
+   "end": 25.1
+  },
+  {
+   "word": "house",
+   "start": 25.1,
+   "end": 25.5
+  },
+  {
+   "word": "worth?\"",
+   "start": 25.5,
+   "end": 25.9
+  },
+  {
+   "word": "And",
+   "start": 26.3,
+   "end": 26.5
+  },
+  {
+   "word": "the",
+   "start": 26.5,
+   "end": 26.6
+  },
+  {
+   "word": "biggest",
+   "start": 26.6,
+   "end": 27.0
+  },
+  {
+   "word": "tipper",
+   "start": 27.0,
+   "end": 27.3
+  },
+  {
+   "word": "of",
+   "start": 27.3,
+   "end": 27.4
+  },
+  {
+   "word": "all",
+   "start": 27.4,
+   "end": 27.6
+  },
+  {
+   "word": "was",
+   "start": 27.6,
+   "end": 27.8
+  },
+  {
+   "word": "the",
+   "start": 27.8,
+   "end": 27.9
+  },
+  {
+   "word": "Sultan",
+   "start": 27.9,
+   "end": 28.3
+  },
+  {
+   "word": "himself.",
+   "start": 28.3,
+   "end": 29.0
+  },
+  {
+   "word": "So",
+   "start": 29.4,
+   "end": 29.6
+  },
+  {
+   "word": "some",
+   "start": 29.6,
+   "end": 29.8
+  },
+  {
+   "word": "crews",
+   "start": 29.8,
+   "end": 30.1
+  },
+  {
+   "word": "let",
+   "start": 30.1,
+   "end": 30.3
+  },
+  {
+   "word": "the",
+   "start": 30.3,
+   "end": 30.4
+  },
+  {
+   "word": "fire",
+   "start": 30.4,
+   "end": 30.7
+  },
+  {
+   "word": "spread,",
+   "start": 30.7,
+   "end": 31.3
+  },
+  {
+   "word": "and",
+   "start": 31.5,
+   "end": 31.6
+  },
+  {
+   "word": "waited",
+   "start": 31.6,
+   "end": 32.0
+  },
+  {
+   "word": "for",
+   "start": 32.0,
+   "end": 32.1
+  },
+  {
+   "word": "him",
+   "start": 32.1,
+   "end": 32.2
+  },
+  {
+   "word": "to",
+   "start": 32.2,
+   "end": 32.4
+  },
+  {
+   "word": "show",
+   "start": 32.4,
+   "end": 32.6
+  },
+  {
+   "word": "up.",
+   "start": 32.6,
+   "end": 32.9
+  },
+  {
+   "word": "It's",
+   "start": 33.5,
+   "end": 33.6
+  },
+  {
+   "word": "like",
+   "start": 33.6,
+   "end": 33.8
+  },
+  {
+   "word": "paying",
+   "start": 33.8,
+   "end": 34.1
+  },
+  {
+   "word": "a",
+   "start": 34.1,
+   "end": 34.14
+  },
+  {
+   "word": "plumber",
+   "start": 34.1,
+   "end": 34.5
+  },
+  {
+   "word": "by",
+   "start": 34.5,
+   "end": 34.7
+  },
+  {
+   "word": "the",
+   "start": 34.7,
+   "end": 34.9
+  },
+  {
+   "word": "hour.",
+   "start": 34.9,
+   "end": 35.3
+  },
+  {
+   "word": "The",
+   "start": 35.7,
+   "end": 35.8
+  },
+  {
+   "word": "longer",
+   "start": 35.8,
+   "end": 36.2
+  },
+  {
+   "word": "the",
+   "start": 36.2,
+   "end": 36.3
+  },
+  {
+   "word": "leak,",
+   "start": 36.3,
+   "end": 36.8
+  },
+  {
+   "word": "the",
+   "start": 36.9,
+   "end": 37.1
+  },
+  {
+   "word": "bigger",
+   "start": 37.1,
+   "end": 37.4
+  },
+  {
+   "word": "the",
+   "start": 37.4,
+   "end": 37.5
+  },
+  {
+   "word": "bill.",
+   "start": 37.5,
+   "end": 37.9
+  },
+  {
+   "word": "And",
+   "start": 38.2,
+   "end": 38.3
+  },
+  {
+   "word": "if",
+   "start": 38.3,
+   "end": 38.4
+  },
+  {
+   "word": "they",
+   "start": 38.4,
+   "end": 38.6
+  },
+  {
+   "word": "rescued",
+   "start": 38.6,
+   "end": 39.0
+  },
+  {
+   "word": "your",
+   "start": 39.0,
+   "end": 39.2
+  },
+  {
+   "word": "furniture",
+   "start": 39.2,
+   "end": 39.7
+  },
+  {
+   "word": "from",
+   "start": 39.7,
+   "end": 39.9
+  },
+  {
+   "word": "the",
+   "start": 39.9,
+   "end": 40.0
+  },
+  {
+   "word": "flames,",
+   "start": 40.0,
+   "end": 40.7
+  },
+  {
+   "word": "you",
+   "start": 40.9,
+   "end": 41.0
+  },
+  {
+   "word": "might",
+   "start": 41.0,
+   "end": 41.2
+  },
+  {
+   "word": "never",
+   "start": 41.2,
+   "end": 41.4
+  },
+  {
+   "word": "see",
+   "start": 41.4,
+   "end": 41.7
+  },
+  {
+   "word": "it",
+   "start": 41.7,
+   "end": 41.8
+  },
+  {
+   "word": "again.",
+   "start": 41.8,
+   "end": 42.2
+  },
+  {
+   "word": "Today,",
+   "start": 42.7,
+   "end": 43.2
+  },
+  {
+   "word": "firefighters",
+   "start": 43.4,
+   "end": 44.1
+  },
+  {
+   "word": "get",
+   "start": 44.1,
+   "end": 44.2
+  },
+  {
+   "word": "a",
+   "start": 44.2,
+   "end": 44.3
+  },
+  {
+   "word": "salary.",
+   "start": 44.3,
+   "end": 44.9
+  },
+  {
+   "word": "That's",
+   "start": 45.2,
+   "end": 45.4
+  },
+  {
+   "word": "why",
+   "start": 45.4,
+   "end": 45.7
+  },
+  {
+   "word": "they're",
+   "start": 45.7,
+   "end": 45.9
+  },
+  {
+   "word": "in",
+   "start": 45.9,
+   "end": 46.0
+  },
+  {
+   "word": "a",
+   "start": 46.0,
+   "end": 46.04
+  },
+  {
+   "word": "hurry.",
+   "start": 46.0,
+   "end": 46.5
+  },
+  {
+   "word": "And",
+   "start": 46.8,
+   "end": 47.0
+  },
+  {
+   "word": "why",
+   "start": 47.0,
+   "end": 47.2
+  },
+  {
+   "word": "the",
+   "start": 47.2,
+   "end": 47.3
+  },
+  {
+   "word": "fire",
+   "start": 47.3,
+   "end": 47.6
+  },
+  {
+   "word": "no",
+   "start": 47.6,
+   "end": 47.8
+  },
+  {
+   "word": "longer",
+   "start": 47.8,
+   "end": 48.2
+  },
+  {
+   "word": "waits",
+   "start": 48.2,
+   "end": 48.5
+  },
+  {
+   "word": "for",
+   "start": 48.5,
+   "end": 48.6
+  },
+  {
+   "word": "the",
+   "start": 48.6,
+   "end": 48.7
+  },
+  {
+   "word": "Sultan.",
+   "start": 48.7,
+   "end": 49.3
+  }
+ ],
+ "aligned": "speko transcript + script"
+}

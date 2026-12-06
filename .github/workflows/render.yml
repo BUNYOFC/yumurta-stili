@@ -1,0 +1,88 @@
+# Render a story on GitHub's machines, split into parts that render at the same time, then joined with the sound mix.
+#   Start it: Actions → render → Run workflow (story = folder name under stories/), or push a file stories/<story>/RENDER.
+#   Result: the "video" artifact of the run (stories/<story>/out/<story>.mp4).
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      story: { description: 'Story folder under stories/', required: true }
+      parts: { description: 'How many parts render at the same time', default: '6' }
+      scale: { description: '1 = 1080x1920, 0.5 = draft', default: '1' }
+  push:
+    paths: ['stories/*/RENDER']
+
+env:
+  CI: '1'
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      story: ${{ steps.p.outputs.story }}
+      parts: ${{ steps.p.outputs.parts }}
+      scale: ${{ steps.p.outputs.scale }}
+      ranges: ${{ steps.p.outputs.ranges }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm, cache-dependency-path: engine/package-lock.json }
+      - run: cd engine && npm ci
+      - name: Which story, how many parts
+        id: p
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            S="${{ inputs.story }}"; N="${{ inputs.parts }}"; SC="${{ inputs.scale }}"
+          else
+            F=$(git diff --name-only HEAD^ HEAD | grep -E '^stories/[^/]+/RENDER$' | head -1)
+            S=$(echo "$F" | cut -d/ -f2); N=$(grep -oP 'parts=\K[0-9]+' "$F" || echo 6); SC=$(grep -oP 'scale=\K[0-9.]+' "$F" || echo 1)
+          fi
+          node engine/render.mjs "$S" --cues
+          python3 tools/parcala.py "stories/$S/audio/cues.json" "$N" > ranges.json
+          echo "story=$S" >> $GITHUB_OUTPUT; echo "parts=$N" >> $GITHUB_OUTPUT; echo "scale=$SC" >> $GITHUB_OUTPUT
+          echo "ranges=$(cat ranges.json)" >> $GITHUB_OUTPUT
+          cat ranges.json
+      - uses: actions/upload-artifact@v4
+        with: { name: cues, path: 'stories/${{ steps.p.outputs.story }}/audio/cues.json' }
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: true
+      matrix:
+        part: ${{ fromJson(needs.plan.outputs.ranges) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm, cache-dependency-path: engine/package-lock.json }
+      - run: cd engine && npm ci
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat >/dev/null
+      - name: Render part ${{ matrix.part.i }}
+        run: |
+          S="${{ needs.plan.outputs.story }}"
+          rm -f "stories/$S/audio/mix.wav"          # parts stay silent; the sound goes on once, after joining
+          node engine/render.mjs "$S" --scale=${{ needs.plan.outputs.scale }} --maxblur=4 --from=${{ matrix.part.from }} --to=${{ matrix.part.to }} --name=part_${{ matrix.part.i }}
+      - uses: actions/upload-artifact@v4
+        with: { name: 'part_${{ matrix.part.i }}', path: 'stories/${{ needs.plan.outputs.story }}/out/part_${{ matrix.part.i }}.mp4' }
+
+  join:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && pip install -q numpy
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'part_*', path: parts, merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        with: { name: cues, path: 'stories/${{ needs.plan.outputs.story }}/audio' }
+      - name: Mix the sound, join the parts, put the sound on
+        run: |
+          S="${{ needs.plan.outputs.story }}"; O="stories/$S/out"; mkdir -p "$O"
+          python3 engine/audio/mix.py "stories/$S"
+          ls parts/part_*.mp4 | sort -V | sed "s|^|file '$PWD/|; s|$|'|" > list.txt
+          ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -c copy joined.mp4
+          ffmpeg -y -loglevel error -i joined.mp4 -i "stories/$S/audio/mix.wav" -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 256k -shortest "$O/$S.mp4"
+          ffprobe -v error -show_entries stream=codec_type,width,height,duration -of compact "$O/$S.mp4"
+      - uses: actions/upload-artifact@v4
+        with: { name: video, path: 'stories/${{ needs.plan.outputs.story }}/out/${{ needs.plan.outputs.story }}.mp4', retention-days: 30 }

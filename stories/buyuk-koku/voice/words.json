@@ -1,0 +1,860 @@
+{
+ "words": [
+  {
+   "word": "London",
+   "start": 0.0,
+   "end": 0.329
+  },
+  {
+   "word": "didn't",
+   "start": 0.329,
+   "end": 0.493
+  },
+  {
+   "word": "get",
+   "start": 0.493,
+   "end": 0.658
+  },
+  {
+   "word": "its",
+   "start": 0.658,
+   "end": 0.822
+  },
+  {
+   "word": "sewers",
+   "start": 0.822,
+   "end": 1.151
+  },
+  {
+   "word": "from",
+   "start": 1.151,
+   "end": 1.315
+  },
+  {
+   "word": "an",
+   "start": 1.315,
+   "end": 1.48
+  },
+  {
+   "word": "engineer.",
+   "start": 1.48,
+   "end": 1.973
+  },
+  {
+   "word": "It",
+   "start": 2.193,
+   "end": 2.357
+  },
+  {
+   "word": "got",
+   "start": 2.357,
+   "end": 2.522
+  },
+  {
+   "word": "them",
+   "start": 2.522,
+   "end": 2.686
+  },
+  {
+   "word": "from",
+   "start": 2.686,
+   "end": 2.85
+  },
+  {
+   "word": "a",
+   "start": 2.85,
+   "end": 3.015
+  },
+  {
+   "word": "smell.",
+   "start": 3.015,
+   "end": 3.179
+  },
+  {
+   "word": "You",
+   "start": 3.399,
+   "end": 3.564
+  },
+  {
+   "word": "see,",
+   "start": 3.564,
+   "end": 3.728
+  },
+  {
+   "word": "in",
+   "start": 3.868,
+   "end": 4.032
+  },
+  {
+   "word": "the",
+   "start": 4.032,
+   "end": 4.197
+  },
+  {
+   "word": "summer",
+   "start": 4.197,
+   "end": 4.526
+  },
+  {
+   "word": "of",
+   "start": 4.526,
+   "end": 4.69
+  },
+  {
+   "word": "eighteen",
+   "start": 4.69,
+   "end": 5.019
+  },
+  {
+   "word": "fifty-eight",
+   "start": 5.019,
+   "end": 5.348
+  },
+  {
+   "word": "a",
+   "start": 5.348,
+   "end": 5.512
+  },
+  {
+   "word": "heatwave",
+   "start": 5.512,
+   "end": 5.841
+  },
+  {
+   "word": "hit,",
+   "start": 5.841,
+   "end": 6.005
+  },
+  {
+   "word": "and",
+   "start": 6.145,
+   "end": 6.31
+  },
+  {
+   "word": "the",
+   "start": 6.31,
+   "end": 6.474
+  },
+  {
+   "word": "Thames,",
+   "start": 6.474,
+   "end": 6.803
+  },
+  {
+   "word": "full",
+   "start": 6.943,
+   "end": 7.107
+  },
+  {
+   "word": "of",
+   "start": 7.107,
+   "end": 7.272
+  },
+  {
+   "word": "the",
+   "start": 7.272,
+   "end": 7.436
+  },
+  {
+   "word": "whole",
+   "start": 7.436,
+   "end": 7.765
+  },
+  {
+   "word": "city's",
+   "start": 7.765,
+   "end": 8.094
+  },
+  {
+   "word": "sewage,",
+   "start": 8.094,
+   "end": 8.423
+  },
+  {
+   "word": "began",
+   "start": 8.563,
+   "end": 8.891
+  },
+  {
+   "word": "to",
+   "start": 8.891,
+   "end": 9.056
+  },
+  {
+   "word": "cook.",
+   "start": 9.056,
+   "end": 9.22
+  },
+  {
+   "word": "Worse,",
+   "start": 9.44,
+   "end": 9.605
+  },
+  {
+   "word": "the",
+   "start": 9.745,
+   "end": 9.909
+  },
+  {
+   "word": "fancy",
+   "start": 9.909,
+   "end": 10.238
+  },
+  {
+   "word": "new",
+   "start": 10.238,
+   "end": 10.402
+  },
+  {
+   "word": "flush",
+   "start": 10.402,
+   "end": 10.567
+  },
+  {
+   "word": "toilets",
+   "start": 10.567,
+   "end": 10.895
+  },
+  {
+   "word": "were",
+   "start": 10.895,
+   "end": 11.06
+  },
+  {
+   "word": "sending",
+   "start": 11.06,
+   "end": 11.389
+  },
+  {
+   "word": "everything",
+   "start": 11.389,
+   "end": 12.046
+  },
+  {
+   "word": "straight",
+   "start": 12.046,
+   "end": 12.211
+  },
+  {
+   "word": "into",
+   "start": 12.211,
+   "end": 12.539
+  },
+  {
+   "word": "the",
+   "start": 12.539,
+   "end": 12.704
+  },
+  {
+   "word": "river.",
+   "start": 12.704,
+   "end": 13.033
+  },
+  {
+   "word": "For",
+   "start": 13.253,
+   "end": 13.417
+  },
+  {
+   "word": "years",
+   "start": 13.417,
+   "end": 13.581
+  },
+  {
+   "word": "people",
+   "start": 13.581,
+   "end": 13.91
+  },
+  {
+   "word": "had",
+   "start": 13.91,
+   "end": 14.075
+  },
+  {
+   "word": "warned",
+   "start": 14.075,
+   "end": 14.403
+  },
+  {
+   "word": "them,",
+   "start": 14.403,
+   "end": 14.568
+  },
+  {
+   "word": "but",
+   "start": 14.708,
+   "end": 14.872
+  },
+  {
+   "word": "Parliament",
+   "start": 14.872,
+   "end": 15.365
+  },
+  {
+   "word": "just",
+   "start": 15.365,
+   "end": 15.53
+  },
+  {
+   "word": "laughed:",
+   "start": 15.53,
+   "end": 15.859
+  },
+  {
+   "word": "\"Too",
+   "start": 15.999,
+   "end": 16.163
+  },
+  {
+   "word": "expensive.",
+   "start": 16.163,
+   "end": 16.656
+  },
+  {
+   "word": "It",
+   "start": 16.876,
+   "end": 17.041
+  },
+  {
+   "word": "can",
+   "start": 17.041,
+   "end": 17.205
+  },
+  {
+   "word": "wait.\"",
+   "start": 17.205,
+   "end": 17.369
+  },
+  {
+   "word": "Except",
+   "start": 17.589,
+   "end": 17.918
+  },
+  {
+   "word": "Parliament",
+   "start": 17.918,
+   "end": 18.411
+  },
+  {
+   "word": "sat",
+   "start": 18.411,
+   "end": 18.576
+  },
+  {
+   "word": "right",
+   "start": 18.576,
+   "end": 18.74
+  },
+  {
+   "word": "on",
+   "start": 18.74,
+   "end": 18.905
+  },
+  {
+   "word": "the",
+   "start": 18.905,
+   "end": 19.069
+  },
+  {
+   "word": "riverbank.",
+   "start": 19.069,
+   "end": 19.562
+  },
+  {
+   "word": "They",
+   "start": 19.782,
+   "end": 19.947
+  },
+  {
+   "word": "soaked",
+   "start": 19.947,
+   "end": 20.275
+  },
+  {
+   "word": "the",
+   "start": 20.275,
+   "end": 20.44
+  },
+  {
+   "word": "curtains",
+   "start": 20.44,
+   "end": 20.769
+  },
+  {
+   "word": "in",
+   "start": 20.769,
+   "end": 20.933
+  },
+  {
+   "word": "chloride",
+   "start": 20.933,
+   "end": 21.262
+  },
+  {
+   "word": "of",
+   "start": 21.262,
+   "end": 21.426
+  },
+  {
+   "word": "lime.",
+   "start": 21.426,
+   "end": 21.591
+  },
+  {
+   "word": "It",
+   "start": 21.811,
+   "end": 21.975
+  },
+  {
+   "word": "didn't",
+   "start": 21.975,
+   "end": 22.139
+  },
+  {
+   "word": "work.",
+   "start": 22.139,
+   "end": 22.304
+  },
+  {
+   "word": "Members",
+   "start": 22.524,
+   "end": 22.853
+  },
+  {
+   "word": "fled",
+   "start": 22.853,
+   "end": 23.017
+  },
+  {
+   "word": "the",
+   "start": 23.017,
+   "end": 23.182
+  },
+  {
+   "word": "chambers",
+   "start": 23.182,
+   "end": 23.51
+  },
+  {
+   "word": "with",
+   "start": 23.51,
+   "end": 23.675
+  },
+  {
+   "word": "handkerchiefs",
+   "start": 23.675,
+   "end": 24.168
+  },
+  {
+   "word": "over",
+   "start": 24.168,
+   "end": 24.497
+  },
+  {
+   "word": "their",
+   "start": 24.497,
+   "end": 24.661
+  },
+  {
+   "word": "noses.",
+   "start": 24.661,
+   "end": 24.99
+  },
+  {
+   "word": "They",
+   "start": 25.21,
+   "end": 25.374
+  },
+  {
+   "word": "even",
+   "start": 25.374,
+   "end": 25.703
+  },
+  {
+   "word": "talked",
+   "start": 25.703,
+   "end": 26.032
+  },
+  {
+   "word": "about",
+   "start": 26.032,
+   "end": 26.361
+  },
+  {
+   "word": "moving",
+   "start": 26.361,
+   "end": 26.69
+  },
+  {
+   "word": "Parliament",
+   "start": 26.69,
+   "end": 27.183
+  },
+  {
+   "word": "to",
+   "start": 27.183,
+   "end": 27.347
+  },
+  {
+   "word": "another",
+   "start": 27.347,
+   "end": 27.84
+  },
+  {
+   "word": "city.",
+   "start": 27.84,
+   "end": 28.169
+  },
+  {
+   "word": "And",
+   "start": 28.389,
+   "end": 28.554
+  },
+  {
+   "word": "the",
+   "start": 28.554,
+   "end": 28.718
+  },
+  {
+   "word": "sewer",
+   "start": 28.718,
+   "end": 29.047
+  },
+  {
+   "word": "money",
+   "start": 29.047,
+   "end": 29.376
+  },
+  {
+   "word": "that",
+   "start": 29.376,
+   "end": 29.54
+  },
+  {
+   "word": "had",
+   "start": 29.54,
+   "end": 29.704
+  },
+  {
+   "word": "waited",
+   "start": 29.704,
+   "end": 30.033
+  },
+  {
+   "word": "for",
+   "start": 30.033,
+   "end": 30.198
+  },
+  {
+   "word": "years",
+   "start": 30.198,
+   "end": 30.362
+  },
+  {
+   "word": "was",
+   "start": 30.362,
+   "end": 30.526
+  },
+  {
+   "word": "approved",
+   "start": 30.526,
+   "end": 31.02
+  },
+  {
+   "word": "within",
+   "start": 31.02,
+   "end": 31.348
+  },
+  {
+   "word": "weeks.",
+   "start": 31.348,
+   "end": 31.513
+  },
+  {
+   "word": "It's",
+   "start": 31.733,
+   "end": 31.897
+  },
+  {
+   "word": "like",
+   "start": 31.897,
+   "end": 32.062
+  },
+  {
+   "word": "a",
+   "start": 32.062,
+   "end": 32.226
+  },
+  {
+   "word": "leak",
+   "start": 32.226,
+   "end": 32.39
+  },
+  {
+   "word": "in",
+   "start": 32.39,
+   "end": 32.555
+  },
+  {
+   "word": "your",
+   "start": 32.555,
+   "end": 32.719
+  },
+  {
+   "word": "house:",
+   "start": 32.719,
+   "end": 32.884
+  },
+  {
+   "word": "you",
+   "start": 33.024,
+   "end": 33.188
+  },
+  {
+   "word": "ignore",
+   "start": 33.188,
+   "end": 33.517
+  },
+  {
+   "word": "it",
+   "start": 33.517,
+   "end": 33.681
+  },
+  {
+   "word": "for",
+   "start": 33.681,
+   "end": 33.846
+  },
+  {
+   "word": "months,",
+   "start": 33.846,
+   "end": 34.01
+  },
+  {
+   "word": "until",
+   "start": 34.15,
+   "end": 34.479
+  },
+  {
+   "word": "it",
+   "start": 34.479,
+   "end": 34.643
+  },
+  {
+   "word": "drips",
+   "start": 34.643,
+   "end": 34.808
+  },
+  {
+   "word": "onto",
+   "start": 34.808,
+   "end": 35.136
+  },
+  {
+   "word": "your",
+   "start": 35.136,
+   "end": 35.301
+  },
+  {
+   "word": "own",
+   "start": 35.301,
+   "end": 35.465
+  },
+  {
+   "word": "bed.",
+   "start": 35.465,
+   "end": 35.63
+  },
+  {
+   "word": "Once",
+   "start": 35.85,
+   "end": 36.014
+  },
+  {
+   "word": "the",
+   "start": 36.014,
+   "end": 36.178
+  },
+  {
+   "word": "tunnels",
+   "start": 36.178,
+   "end": 36.507
+  },
+  {
+   "word": "were",
+   "start": 36.507,
+   "end": 36.672
+  },
+  {
+   "word": "finished,",
+   "start": 36.672,
+   "end": 37.165
+  },
+  {
+   "word": "cholera",
+   "start": 37.305,
+   "end": 37.798
+  },
+  {
+   "word": "never",
+   "start": 37.798,
+   "end": 38.127
+  },
+  {
+   "word": "came",
+   "start": 38.127,
+   "end": 38.291
+  },
+  {
+   "word": "back",
+   "start": 38.291,
+   "end": 38.456
+  },
+  {
+   "word": "to",
+   "start": 38.456,
+   "end": 38.62
+  },
+  {
+   "word": "London.",
+   "start": 38.62,
+   "end": 38.949
+  },
+  {
+   "word": "But",
+   "start": 39.169,
+   "end": 39.333
+  },
+  {
+   "word": "they",
+   "start": 39.333,
+   "end": 39.498
+  },
+  {
+   "word": "thought",
+   "start": 39.498,
+   "end": 39.662
+  },
+  {
+   "word": "cholera",
+   "start": 39.662,
+   "end": 40.155
+  },
+  {
+   "word": "spread",
+   "start": 40.155,
+   "end": 40.32
+  },
+  {
+   "word": "through",
+   "start": 40.32,
+   "end": 40.484
+  },
+  {
+   "word": "the",
+   "start": 40.484,
+   "end": 40.649
+  },
+  {
+   "word": "smell.",
+   "start": 40.649,
+   "end": 40.813
+  },
+  {
+   "word": "The",
+   "start": 41.033,
+   "end": 41.197
+  },
+  {
+   "word": "germ",
+   "start": 41.197,
+   "end": 41.362
+  },
+  {
+   "word": "was",
+   "start": 41.362,
+   "end": 41.526
+  },
+  {
+   "word": "actually",
+   "start": 41.526,
+   "end": 42.019
+  },
+  {
+   "word": "in",
+   "start": 42.019,
+   "end": 42.184
+  },
+  {
+   "word": "the",
+   "start": 42.184,
+   "end": 42.348
+  },
+  {
+   "word": "water.",
+   "start": 42.348,
+   "end": 42.677
+  },
+  {
+   "word": "So",
+   "start": 42.897,
+   "end": 43.061
+  },
+  {
+   "word": "London",
+   "start": 43.061,
+   "end": 43.39
+  },
+  {
+   "word": "was",
+   "start": 43.39,
+   "end": 43.555
+  },
+  {
+   "word": "saved",
+   "start": 43.555,
+   "end": 43.883
+  },
+  {
+   "word": "by",
+   "start": 43.883,
+   "end": 44.048
+  },
+  {
+   "word": "a",
+   "start": 44.048,
+   "end": 44.212
+  },
+  {
+   "word": "wrong",
+   "start": 44.212,
+   "end": 44.377
+  },
+  {
+   "word": "idea,",
+   "start": 44.377,
+   "end": 44.705
+  },
+  {
+   "word": "and",
+   "start": 44.845,
+   "end": 45.01
+  },
+  {
+   "word": "an",
+   "start": 45.01,
+   "end": 45.174
+  },
+  {
+   "word": "unbearable",
+   "start": 45.174,
+   "end": 45.832
+  },
+  {
+   "word": "smell.",
+   "start": 45.832,
+   "end": 45.996
+  }
+ ],
+ "estimated": true
+}

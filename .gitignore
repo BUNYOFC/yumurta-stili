@@ -1,0 +1,10 @@
+node_modules/
+stories/*/out/
+stories/*/audio/*.wav
+stories/*/voice/*.wav
+!stories/*/voice/voice.wav
+ref/
+*.mp4
+!ornek/is-odasi.mp4
+__pycache__/
+ses-denemeleri/
