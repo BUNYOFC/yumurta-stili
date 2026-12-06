@@ -1,7 +1,7 @@
 // render.mjs — frame-exact capture: puppeteer calls window.render(t) for every frame, pipes PNGs into ffmpeg.
 //   node render.mjs <story>                      full video  -> stories/<story>/out/<name>.mp4 (with stories/<story>/audio/mix.wav if present)
 //   node render.mjs <story> --stills=1,5.5,12    contact sheet of chosen seconds -> stories/<story>/out/stills.jpg
-//   options: --scale=0.5 (draft), --from=s --to=s (a part), --crf=16, --maxblur=4 (fewer motion-blur samples: faster drafts)
+//   options: --scale=0.5 (draft), --from=s --to=s (a part), --crf=16, --maxblur=4 (fewer motion-blur samples: faster drafts), --nocap (no captions: covers)
 import puppeteer from 'puppeteer-core';
 import fs from 'node:fs'; import path from 'node:path'; import { spawn, execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -24,7 +24,7 @@ const page = await browser.newPage();
 page.on('pageerror', e => console.log('PAGEERROR', e.message));
 page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.log('CONSOLE', m.text()); });
 await page.setViewport({ width: 540, height: 960 });
-await page.goto(`http://127.0.0.1:${port}/engine/index.html?story=${story}&capture=1&scale=${scale}${args.maxblur ? '&maxblur=' + args.maxblur : ''}`, { waitUntil: 'load' });
+await page.goto(`http://127.0.0.1:${port}/engine/index.html?story=${story}&capture=1&scale=${scale}${args.maxblur ? '&maxblur=' + args.maxblur : ''}${args.nocap ? '&nocap=1' : ''}`, { waitUntil: 'load' });
 await page.waitForFunction(() => window.__ready, { timeout: 120000 });
 const meta = await page.evaluate(() => window.__meta);
 fs.mkdirSync(path.join(SD, 'audio'), { recursive: true });
